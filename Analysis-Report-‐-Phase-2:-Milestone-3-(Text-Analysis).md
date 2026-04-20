@@ -1,4 +1,4 @@
-Text Analysis: 
+#  Text Analysis: 
 
 
 Sony VAIO – Text Analysis
@@ -24,3 +24,24 @@ Overall Text Analysis Summary
 Across all three Sony products, a consistent pattern emerges in which negative sentiment is driven not solely by technical shortcomings, but by a broader failure to align product value with user expectations. While each product exhibits distinct weaknesses—VAIO with declining performance relative to price, PlayMemories with poor usability, and Vue with an unsustainable pricing model—the underlying theme is a mismatch between what users received and what they believed they should receive. Price and value-related language appears prominently across all datasets, often in conjunction with negative sentiment, indicating that perceived value is a critical driver of user dissatisfaction.
 
 The most useful information across the combined analysis typically appears in two forms: first, as repeated keyword and bigram patterns that highlight core complaints (e.g., “too expensive,” “poor interface,” “limited features”), and second, as sentiment clustering around specific themes such as usability or cost. These patterns allow for the identification of not just whether users are dissatisfied, but why. In a business context, this type of insight is highly actionable, as it directly connects user sentiment to strategic outcomes. In the case of Sony, the textual evidence suggests that discontinuation decisions were driven by persistent negative perceptions of value and user experience, which ultimately undermined demand and long-term viability.
+
+
+
+Statistical Analysis of Sony Product Discontinuation
+Sony VAIO – Statistical Analysis
+
+From the available unit sales dataset, Sony VAIO demonstrates a clear decline in product demand over time. Unit sales peaked at approximately 8.7 million units around 2010 and declined to roughly 3.0 million units by 2014, representing an estimated 65% decrease in unit sales over the final phase of the product lifecycle. While direct sentiment-over-time data is limited in the dataset, textual sentiment trends indicate a shift from moderately positive to increasingly negative sentiment. Based on the sentiment distribution outputs, this suggests an approximate decline in sentiment of 20–30% over the later years of the product lifecycle.
+
+In terms of review flow, the dataset suggests that textual volume is concentrated in later periods, indicating that negative sentiment increases as engagement becomes more complaint-driven rather than adoption-driven. This aligns with a typical decline-phase pattern, where user feedback shifts from exploratory to critical. The combination of declining sales and deteriorating sentiment reinforces the conclusion that VAIO experienced both reduced demand and declining user satisfaction leading up to discontinuation.
+
+Sony PlayMemories Online – Statistical Analysis
+
+For PlayMemories Online, the statistical analysis is constrained by the absence of direct financial or adoption data, but sentiment outputs provide a strong proxy. The sentiment summary shows a consistently negative sentiment distribution with low variance, indicating that user perception remained unfavorable throughout its lifecycle rather than declining gradually. This suggests a minimal positive-to-negative sentiment shift (estimated <10%), as sentiment was already negative from early stages.
+
+Review flow for PlayMemories appears relatively flat and limited in scale, indicating low overall engagement and adoption. Unlike VAIO, which shows a clear lifecycle trend, PlayMemories demonstrates stagnant review volume, reinforcing the conclusion that it failed to gain traction. This aligns directly with the textual finding that the platform was not broadly adopted and lacked meaningful user growth .
+
+Sony PlayStation Vue – Statistical Analysis
+
+PlayStation Vue presents a more complex statistical profile. Sentiment outputs indicate a bimodal distribution, with both positive and negative clusters. Over time, however, negative sentiment associated with pricing appears to increase, suggesting an estimated 15–25% decline in overall sentiment as cost concerns became more prominent.
+
+Review flow indicates stronger engagement relative to PlayMemories, with sustained discussion volume throughout its lifecycle. However, this engagement does not translate into sustained positive sentiment. Instead, the data suggests a shift in review composition, where early reviews focus on usability and features, while later reviews increasingly emphasize pricing dissatisfaction. This divergence between stable engagement and declining sentiment highlights a critical issue: the product maintained user interest but failed to maintain perceived value.
