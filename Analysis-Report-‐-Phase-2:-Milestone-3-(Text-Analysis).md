@@ -1,4 +1,4 @@
-#  Text Analysis: 
+  Text Analysis: 
 
 
 Sony VAIO – Text Analysis
@@ -45,3 +45,10 @@ Sony PlayStation Vue – Statistical Analysis
 PlayStation Vue presents a more complex statistical profile. Sentiment outputs indicate a bimodal distribution, with both positive and negative clusters. Over time, however, negative sentiment associated with pricing appears to increase, suggesting an estimated 15–25% decline in overall sentiment as cost concerns became more prominent.
 
 Review flow indicates stronger engagement relative to PlayMemories, with sustained discussion volume throughout its lifecycle. However, this engagement does not translate into sustained positive sentiment. Instead, the data suggests a shift in review composition, where early reviews focus on usability and features, while later reviews increasingly emphasize pricing dissatisfaction. This divergence between stable engagement and declining sentiment highlights a critical issue: the product maintained user interest but failed to maintain perceived value.
+
+
+
+
+Visualization of Data:
+
+<img width="1261" height="796" alt="Screenshot 2026-04-20 180147" src="https://github.com/user-attachments/assets/c424d355-1855-4e2f-93ca-c068e321dd8b" />
