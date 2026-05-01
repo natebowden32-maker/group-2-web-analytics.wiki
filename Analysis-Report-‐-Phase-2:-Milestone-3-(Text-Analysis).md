@@ -1,54 +1,54 @@
-  Text Analysis: 
+# Text Analysis Report — Phase 2: Milestone 3
 
+## Google Discontinued Products: Sentiment & Text Analysis
 
-Sony VAIO – Text Analysis
+---
 
-The textual analysis of Sony VAIO reveals a clear tension between premium positioning and declining perceived value, with recurring themes centered on price, performance, and overall user experience. Across the dataset, terms associated with pricing—such as “expensive,” “cost,” and “value”—appear frequently and are often paired with negative descriptors in bigram patterns (e.g., “high price,” “not worth”). This indicates that users consistently perceived VAIO laptops as overpriced relative to their performance. While earlier mentions highlight design and build quality as positive aspects of the experience, later text shifts toward dissatisfaction with performance and reliability, including references to slower speeds, outdated hardware, and battery concerns.
+### Google Stadia — Text Analysis
 
-Usability and overall experience appear as mixed but declining themes. Early user sentiment suggests that VAIO products were intuitive and aesthetically appealing, reinforcing their premium brand identity. However, over time, usability concerns become more prominent, particularly when tied to system performance and longevity. The most useful textual information in this case emerges from repeated co-occurrence of price-related and performance-related terms, which together signal a breakdown in value perception. This type of insight typically appears as clusters of negative sentiment around phrases that combine cost and functionality, indicating that the product no longer justified its price point—an important factor in Sony’s eventual discontinuation of the VAIO line.
+TF-IDF keyword analysis reveals a clear shift in discussion focus before and after Stadia's discontinuation. Before shutdown, dominant terms centered on **gaming, internet, video, future**, and **google stadia** — reflecting active interest in the product's potential as a cloud gaming platform. After discontinuation, the keyword landscape shifts toward **games, remember, fail, cloud**, and **service**, indicating a retrospective and critical tone.
 
-Sony PlayMemories Online – Text Analysis
+The keyword co-occurrence network shows that Stadia's discussions cluster tightly around the **games–play–gaming–internet** hub, with the **connection–internet** co-occurrence edge (weight 26) pointing to persistent frustration with streaming latency — a core reason for the product's failure.
 
-The analysis of PlayMemories Online is dominated by consistently negative sentiment, particularly around usability and overall user experience. Textual patterns strongly emphasize interface-related frustrations, with frequent mentions of terms such as “difficult,” “confusing,” “limited,” and “outdated.” These words often appear in combination with usability-related bigrams (e.g., “poor interface,” “limited features”), indicating that the platform failed to meet user expectations for a modern cloud-based service. Unlike VAIO, where sentiment shifts over time, PlayMemories exhibits a more uniform pattern of dissatisfaction, suggesting that usability issues were persistent rather than emerging over time.
+Statistical t-test results show **no significant change** in mean polarity before vs. after discontinuation (t=0.789, p=0.430). This may be explained by Google's decision to offer full refunds to all Stadia users, which softened the negative public reaction following the shutdown announcement.
 
-From a value perspective, the platform is not criticized as heavily for pricing but rather for what it lacked in functionality relative to competing services. Users appear to evaluate value in terms of feature completeness and ease of use, rather than cost alone. The overall experience is characterized by frustration with synchronization, storage limitations, and lack of seamless integration outside the Sony ecosystem. The most useful information in this dataset comes from the consistency of negative descriptors tied to usability themes, which typically appear as repeated low-variance sentiment clusters. This type of pattern—where complaints are highly concentrated around a specific issue—provides strong evidence of a systemic product weakness, reinforcing the conclusion that poor user experience drove low adoption and eventual discontinuation.
+ABSA analysis identifies **Product Quality** as the most negatively discussed aspect, with user comments frequently citing hardware limitations and latency issues. **Timing/Innovation** receives net positive sentiment, with many users acknowledging that Stadia's cloud gaming concept was ahead of its time.
 
-Sony PlayStation Vue – Text Analysis
+---
 
-PlayStation Vue presents a more nuanced textual profile, with a clear divergence between positive user experience and negative perceptions of price and value. Terms related to usability and functionality—such as “interface,” “DVR,” and “features”—are frequently associated with positive sentiment, indicating that the platform was technically well-executed. Users often describe the service as intuitive and feature-rich, suggesting that, from a usability standpoint, Vue performed strongly relative to competitors.
+### Google Glass — Text Analysis
 
-However, this positive sentiment is consistently offset by strong negative language surrounding pricing and overall cost structure. Words such as “expensive,” “price,” and “cost” dominate the negative sentiment space and frequently appear in bigrams like “high cost” or “too expensive.” This indicates that while users appreciated the product’s functionality, they ultimately viewed it as financially unsustainable. The overall user experience is therefore characterized by a disconnect between product quality and perceived value. The most useful textual information in this case comes from contrasting sentiment clusters—positive language tied to usability and negative language tied to price—which together reveal that the failure of PlayStation Vue was not due to product deficiencies, but rather to an uncompetitive pricing model.
+Google Glass presents the most dramatic sentiment shift of the three products. Before discontinuation, top TF-IDF terms include **google glass, vision, ahead of time, future**, and **apple** — reflecting a technology-forward framing and frequent comparisons to emerging wearable devices. After discontinuation, **remember, privacy, camera**, and **apple vision** become prominent, indicating nostalgia mixed with retrospective criticism of the product's privacy implications.
 
-Overall Text Analysis Summary
+The co-occurrence network reveals the strongest single edge across all three products: **apple–vision** with a co-occurrence weight of 58. This reflects the volume of discussions comparing Google Glass to the Apple Vision Pro, with users frequently framing Glass as a pioneering product that arrived too early to succeed commercially.
 
-Across all three Sony products, a consistent pattern emerges in which negative sentiment is driven not solely by technical shortcomings, but by a broader failure to align product value with user expectations. While each product exhibits distinct weaknesses—VAIO with declining performance relative to price, PlayMemories with poor usability, and Vue with an unsustainable pricing model—the underlying theme is a mismatch between what users received and what they believed they should receive. Price and value-related language appears prominently across all datasets, often in conjunction with negative sentiment, indicating that perceived value is a critical driver of user dissatisfaction.
+Statistical analysis confirms a **significant drop in sentiment** after discontinuation (t=2.426, p=0.016). Google Glass had the highest pre-discontinuation mean polarity (0.138) of the three products, suggesting it carried a stronger positive legacy — which then declined measurably after shutdown.
 
-The most useful information across the combined analysis typically appears in two forms: first, as repeated keyword and bigram patterns that highlight core complaints (e.g., “too expensive,” “poor interface,” “limited features”), and second, as sentiment clustering around specific themes such as usability or cost. These patterns allow for the identification of not just whether users are dissatisfied, but why. In a business context, this type of insight is highly actionable, as it directly connects user sentiment to strategic outcomes. In the case of Sony, the textual evidence suggests that discontinuation decisions were driven by persistent negative perceptions of value and user experience, which ultimately undermined demand and long-term viability.
+ABSA results show **Adoption Ability** as a major negative aspect, with privacy concerns being the dominant theme. **Timing/Innovation** is the only aspect across all products with net positive sentiment.
 
+---
 
+### Google+ — Text Analysis
 
-Statistical Analysis of Sony Product Discontinuation
-Sony VAIO – Statistical Analysis
+Google+ shows the most nostalgia-driven post-discontinuation discourse. Before shutdown, top keywords include **youtube, video, facebook, love**, and **friends** — reflecting Google+'s role as a social sharing platform embedded in the YouTube commenting system. After discontinuation, **remember, miss, used**, and **social** rise to the top, with "remember" ranking as the single most distinctive keyword in post-shutdown comments.
 
-From the available unit sales dataset, Sony VAIO demonstrates a clear decline in product demand over time. Unit sales peaked at approximately 8.7 million units around 2010 and declined to roughly 3.0 million units by 2014, representing an estimated 65% decrease in unit sales over the final phase of the product lifecycle. While direct sentiment-over-time data is limited in the dataset, textual sentiment trends indicate a shift from moderately positive to increasingly negative sentiment. Based on the sentiment distribution outputs, this suggests an approximate decline in sentiment of 20–30% over the later years of the product lifecycle.
+The co-occurrence network is entirely centered around **youtube** as the hub node, connected to "comment," "video," "comments," and "facebook." This reflects the historical context in which many users encountered Google+ involuntarily — through the forced YouTube commenting integration — making YouTube the primary lens through which the platform is remembered and discussed.
 
-In terms of review flow, the dataset suggests that textual volume is concentrated in later periods, indicating that negative sentiment increases as engagement becomes more complaint-driven rather than adoption-driven. This aligns with a typical decline-phase pattern, where user feedback shifts from exploratory to critical. The combination of declining sales and deteriorating sentiment reinforces the conclusion that VAIO experienced both reduced demand and declining user satisfaction leading up to discontinuation.
+Statistical analysis shows a **significant decline** in mean polarity after discontinuation (t=2.404, p=0.016), consistent with Google Glass. Users expressed genuine frustration at being forced to migrate away from a platform they had built connections on.
 
-Sony PlayMemories Online – Statistical Analysis
+---
 
-For PlayMemories Online, the statistical analysis is constrained by the absence of direct financial or adoption data, but sentiment outputs provide a strong proxy. The sentiment summary shows a consistently negative sentiment distribution with low variance, indicating that user perception remained unfavorable throughout its lifecycle rather than declining gradually. This suggests a minimal positive-to-negative sentiment shift (estimated <10%), as sentiment was already negative from early stages.
+### Cross-Product Summary
 
-Review flow for PlayMemories appears relatively flat and limited in scale, indicating low overall engagement and adoption. Unlike VAIO, which shows a clear lifecycle trend, PlayMemories demonstrates stagnant review volume, reinforcing the conclusion that it failed to gain traction. This aligns directly with the textual finding that the platform was not broadly adopted and lacked meaningful user growth .
+Across all three products, a consistent post-discontinuation pattern emerges:
 
-Sony PlayStation Vue – Statistical Analysis
+- **"Remember"** appears as a top-ranked keyword after shutdown for all three products, pointing to nostalgia as the dominant emotional response to product discontinuation
+- **Product Quality** is the most discussed aspect overall (124 mentions) and skews heavily negative (77 negative vs. 36 positive)
+- **Timing/Innovation** is the only aspect with net positive sentiment across products — users consistently acknowledge that these products had visionary concepts, even when execution fell short
+- Sentiment decline is statistically significant for Google Glass and Google+ but not Stadia, likely due to Stadia's full-refund policy mitigating negative reaction
 
-PlayStation Vue presents a more complex statistical profile. Sentiment outputs indicate a bimodal distribution, with both positive and negative clusters. Over time, however, negative sentiment associated with pricing appears to increase, suggesting an estimated 15–25% decline in overall sentiment as cost concerns became more prominent.
-
-Review flow indicates stronger engagement relative to PlayMemories, with sustained discussion volume throughout its lifecycle. However, this engagement does not translate into sustained positive sentiment. Instead, the data suggests a shift in review composition, where early reviews focus on usability and features, while later reviews increasingly emphasize pricing dissatisfaction. This divergence between stable engagement and declining sentiment highlights a critical issue: the product maintained user interest but failed to maintain perceived value.
-
-
-
-
-Visualization of Data:
-
-<img width="1261" height="796" alt="Screenshot 2026-04-20 180147" src="https://github.com/user-attachments/assets/c424d355-1855-4e2f-93ca-c068e321dd8b" />
+| Product | Before Mean | After Mean | p-value | Significant? |
+|---------|-------------|------------|---------|--------------|
+| Google Stadia | 0.099 | 0.086 | 0.430 | No |
+| Google Glass | 0.138 | 0.089 | 0.016 | Yes |
+| Google+ | 0.119 | 0.072 | 0.016 | Yes |
