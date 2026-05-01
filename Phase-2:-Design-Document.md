@@ -1,23 +1,65 @@
-Consumer Sentiment Analysis for Product Discontinuation Decisions
-1. Introduction
-This project analyzes the factors driving the discontinuation of Sony products by combining consumer sentiment analysis with a structured analytics pipeline. The system integrates data collection, cleaning, sentiment modeling, and visualization into a decision-support framework. This project extends beyond traditional sentiment analysis by operationalizing insights into a repeatable system using Python and a Streamlit dashboard.
-2. Data Collection
-Data is collected using a scraping pipeline that extracts product reviews and metadata. The raw data is stored in CSV format (sony_raw_data.csv) to support downstream processing and scalability. The modular design allows for future integration of APIs and additional data sources.
-3. Data Cleaning
-A preprocessing pipeline standardizes text, removes noise, and ensures consistency across records. The cleaned dataset (sony_cleaned_data.csv) improves sentiment accuracy and reliability of analysis.
-4. Sentiment Analysis
-Sentiment analysis classifies reviews into positive, neutral, and negative categories. Outputs are structured for aggregation at product and feature levels, enabling deeper insights.
-5. Feature-Level Insights
-Feature-level sentiment mapping identifies drivers of customer satisfaction and dissatisfaction, such as battery life or durability. This supports root-cause analysis.
-6. Dashboard Design
-The dashboard is implemented using Streamlit and integrates Plotly visualizations. It includes KPI metrics, product comparisons, feature insights, and a decision-support layout. Caching ensures efficient data loading and responsiveness.
-7. Decision Framework
-The system evaluates sentiment score, feature weaknesses, consumer language intensity, and backlash risk to guide discontinuation decisions. This ensures decisions incorporate both financial and customer perception factors.
-8. System Architecture
-The architecture consists of four layers: Data Layer (scraping and storage), Processing Layer (cleaning), Analytics Layer (sentiment modeling), and Presentation Layer (dashboard visualization). This modular design supports scalability and maintainability.
-9. Limitations
-Limitations include reliance on CSV storage, limited scalability of scraping scripts, basic sentiment models, and lack of full automation.
-10. Future Improvements
-Future enhancements include pipeline automation, API integration, advanced NLP models, database integration, enhanced dashboard interactivity, and predictive analytics.
-11. Conclusion
-This project demonstrates how an integrated analytics system can support strategic product decisions by transforming consumer feedback into actionable insights.
+# Consumer Sentiment Analysis for Google Product Discontinuation Decisions
+
+## 1. Introduction
+
+This project analyzes how public sentiment toward three discontinued Google products — **Google Stadia**, **Google Glass**, and **Google+** — shifted over time, specifically before and after each product's discontinuation announcement. The system integrates YouTube data collection, text preprocessing, multi-layered sentiment analysis, and interactive dashboard visualization into a unified analytics pipeline.
+
+The core research question: *Did consumer sentiment shift significantly after Google announced the discontinuation of these products, and what specific aspects drove user satisfaction or dissatisfaction?*
+
+## 2. Data Collection
+
+Data is collected using a YouTube comment scraping pipeline. For each of the three products, comments are gathered from two time windows — before and after the discontinuation date — to enable temporal comparison. Raw data is stored as CSV files (`old_*_raw.csv` and `recent_*_raw.csv`) in the repository.
+
+## 3. Data Cleaning
+
+A preprocessing pipeline standardizes and denoises the raw comment data:
+- Removes duplicate comments
+- Strips URLs and HTML tags
+- Removes emoji characters
+- Filters out very short comments (under 5 words)
+- Parses and standardizes dates
+- Labels each comment as `before_discontinuation` or `after_discontinuation`
+
+Cleaned datasets are exported per product for downstream analysis.
+
+## 4. Sentiment Analysis
+
+Two layers of sentiment analysis are applied:
+
+**General Sentiment (TextBlob):** Each comment is scored on a continuous polarity scale from -1 (very negative) to +1 (very positive). Comments are categorized as Positive (>0.05), Neutral (-0.05 to 0.05), or Negative (<-0.05). Independent samples t-tests are used to compare mean polarity before vs. after discontinuation.
+
+**Aspect-Based Sentiment Analysis (ABSA):** Using `langextract` with the Gemini API, comments are analyzed at the aspect level across five dimensions: Product Quality, Market Demand, Adoption Ability, Timing/Innovation, and Price/Value. Few-shot examples including sarcasm handling are provided to improve accuracy.
+
+## 5. Text and Network Analysis
+
+**TF-IDF:** Scikit-learn TF-IDF with unigrams and bigrams extracts the most distinctive keywords per product per time period, revealing how the dominant discussion topics shift after discontinuation.
+
+**Co-occurrence Network:** A keyword co-occurrence network is built for each product using the top 30 keywords. Nodes represent keywords; edges represent co-occurrence within the same comment (minimum 3 times). The network is exported for Gephi visualization and analyzed using NetworkX for centrality measures (degree and betweenness).
+
+## 6. Dashboard Design
+
+The dashboard is implemented using Streamlit and provides:
+- Sentiment breakdowns by product and time period
+- Polarity distribution charts
+- T-test results and statistical significance indicators
+- ABSA aspect-level sentiment charts
+- Before/after sentiment comparison visualizations
+
+## 7. System Architecture
+
+The pipeline consists of four layers:
+- **Data Layer:** YouTube scraping and CSV storage
+- **Processing Layer:** Text cleaning and normalization
+- **Analytics Layer:** TextBlob scoring, t-tests, TF-IDF, Gephi network, ABSA with langextract
+- **Presentation Layer:** Streamlit dashboard
+
+## 8. Limitations
+
+- Data is limited to YouTube comments, which may not represent all user segments
+- TextBlob polarity scoring does not handle sarcasm well without additional prompting
+- Gemini API rate limits require retry logic for large-scale ABSA extraction
+- Gephi network analysis is based on comment-level co-occurrence, not semantic proximity
+
+## 9. Conclusion
+
+This project demonstrates how an integrated NLP pipeline can surface meaningful shifts in consumer sentiment around product lifecycle events. By combining statistical testing, keyword analysis, network analysis, and LLM-based aspect extraction, the system provides a multi-dimensional view of why users responded the way they did to Google's discontinuation decisions.
