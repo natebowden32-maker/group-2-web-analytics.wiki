@@ -33,11 +33,16 @@ A full end-to-end analytics pipeline:
 
 ---
 
-## Wiki Pages
+## Project Milestones
 
-- [Data Source](Data-Source) — how and where data was collected
-- [Phase 2: Design Document](Phase-2:-Design-Document) — system architecture and pipeline design
-- [Analysis Report – Milestone 3](Analysis-Report-‐-Phase-2:-Milestone-3-(Text-Analysis)) — full text analysis findings (TF-IDF, Gephi, ABSA, t-tests)
+| Milestone | Description | Wiki Page |
+|-----------|-------------|-----------|
+| Milestone 0 | Group Formation | [View](Milestone-0:-Group-Formation) |
+| Milestone 1 | Project Initial Setup | [View](Milestone-1:-Project-Initial-Setup) |
+| Milestone 2 | Data Source & Collection | [View](Milestone-2:-Data-Source-and-Collection) |
+| Milestone 2 | System Design Document | [View](Milestone-2:-System-Design-Document) |
+| Milestone 3 | Analysis Report (Text Analysis) | [View](Milestone-3:-Analysis-Report-(Text-Analysis)) |
+| Milestone 4 | Final Report & Presentation | *(coming May 5)* |
 
 ---
 
