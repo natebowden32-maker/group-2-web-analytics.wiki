@@ -4,16 +4,6 @@
 **University:** Fordham University
 **Submitted:** Week 3 (January 2026)
 
----
-
-## Team Members
-
-| Name | Role |
-|------|------|
-| Honglin Zhao | Data analysis, ABSA pipeline, TF-IDF, Gephi network, statistical analysis, report |
-| Nate Bowden | Project lead, problem statement, general sentiment analysis |
-| *(Member 3)* | Data scraping, YouTube API collection |
-| *(Member 4)* | Dashboard (Streamlit), data cleaning support |
 
 ---
 
