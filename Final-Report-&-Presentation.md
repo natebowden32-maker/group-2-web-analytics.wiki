@@ -10,3 +10,7 @@ This page contains all final deliverables for the Web Analytics project on Googl
 ### Written Report
 
 - [Web Analytics Final Report](https://github.com/natebowden32-maker/group-2-web-analytics/blob/main/Web_%20Analytics_Final_report.docx)
+
+### Dashboard
+
+- [Web Analytics Final Dashboard](https://group-2-dashboard-gq6sbji9qmazwbqkbar3sz.streamlit.app/)
